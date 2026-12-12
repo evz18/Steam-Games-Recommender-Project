@@ -16,11 +16,11 @@ The project focuses on three recommendation approaches:
 - **Content-based filtering:** Use game attributes, including tags and descriptions, to identify similar titles.
 - **Hybrid recommendations:** Combine collaborative and content-based signals to improve recommendation relevance.
 
-A Streamlit application is planned to provide an interactive interface for generating game recommendations.
+A Streamlit web application is planned to provide an interactive interface for generating game recommendations.
 
 ## Dataset
 
-**Source:** [Game Recommendations on Steam — Kaggle](https://www.kaggle.com/datasets/antonkozyriev/game-recommendations-on-steam)
+**Source link:** [Game Recommendations on Steam — Kaggle](https://www.kaggle.com/datasets/antonkozyriev/game-recommendations-on-steam)
 
 The original dataset contains approximately 41 million reviews and metadata for more than 50,000 games.
 
