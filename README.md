@@ -114,13 +114,30 @@ Steam-Games-Recommender-Project/
 - Compare individual approaches against a hybrid recommender.
 - Deploy an interactive Streamlit application.
 
-## Future Evaluation Results
+## Model Evaluation Results
 
-Model performance will be reported after completing the recommendation experiments.
+Models are evaluated on 50,000 validation users using
+a chronological train/validation/test split.
 
 | Model | Recall@10 | NDCG@10 |
-|---|---|---|
-| Popularity baseline | TBD | TBD |
-| Collaborative filtering | TBD | TBD |
-| Content-based | TBD | TBD |
-| Hybrid | TBD | TBD |
+|---|---:|---:|
+| Popularity Baseline | 0.0395 | 0.0180 |
+| Item-Based Collaborative Filtering | 0.0735 | 0.0403 |
+| ALS (Baseline) | 0.0875 | 0.0459 |
+| **ALS (Tuned)** | **0.0914** | **0.0493** |
+| Content-Based Filtering (TF-IDF) | In Progress | In Progress |
+| Hybrid Recommender | Planned | Planned |
+
+### Preliminary Findings
+
+- Item-based collaborative filtering outperformed
+  the popularity baseline.
+- Hyperparameter-tuned ALS achieved the strongest
+  validation performance to date.
+- Tuned ALS improved Recall@10 by approximately
+  131% relative to the popularity baseline.
+- Content-based and hybrid recommendation models
+  are currently under development.
+
+Final test-set evaluation will be conducted after
+model selection is complete.
