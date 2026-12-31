@@ -1,6 +1,6 @@
 # Steam Games Recommendation System
 
-An end-to-end recommendation system using Steam user reviews and game metadata to generate personalized game recommendations.
+An end-to-end recommendation system using user reviews and game metadata from Steam to generate personalized game recommendations.
 
 The project explores collaborative filtering, content-based filtering, and hybrid recommendation approaches, with an emphasis on ranking performance and handling sparse user-item interactions.
 
